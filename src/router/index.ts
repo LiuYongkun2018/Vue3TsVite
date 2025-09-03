@@ -41,6 +41,21 @@ const routes = [
     path: '/pinia',
     name: 'Pinia',
     component: () => import('@/views/PiniaDemo.vue')
+  },
+  {
+    path: '/typescript-basics',
+    name: 'TypeScriptBasics',
+    component: () => import('@/views/TypeScriptBasicsDemo.vue')
+  },
+  {
+    path: '/typescript-advanced',
+    name: 'TypeScriptAdvanced',
+    component: () => import('@/views/TypeScriptAdvancedDemo.vue')
+  },
+  {
+    path: '/typescript-practice',
+    name: 'TypeScriptPractice',
+    component: () => import('@/views/TypeScriptPracticeDemo.vue')
   }
 ]
 

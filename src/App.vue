@@ -11,6 +11,9 @@
         <router-link to="/computed-watch">计算属性与监听器</router-link>
         <router-link to="/directives">指令</router-link>
         <router-link to="/pinia">状态管理(Pinia)</router-link>
+        <router-link to="/typescript-basics">TS基础语法</router-link>
+        <router-link to="/typescript-advanced">TS高级特性</router-link>
+        <router-link to="/typescript-practice">TS实战练习</router-link>
       </nav>
     </header>
 
